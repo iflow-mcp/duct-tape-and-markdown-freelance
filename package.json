@@ -1,5 +1,5 @@
 {
-  "name": "freelance-mcp",
+  "name": "@iflow-mcp/duct-tape-and-markdown-freelance",
   "version": "1.3.0",
   "mcpName": "io.github.duct-tape-and-markdown/freelance",
   "type": "module",
@@ -7,7 +7,7 @@
   "description": "Graph-based workflow enforcement for AI coding agents",
   "main": "dist/index.js",
   "bin": {
-    "freelance": "dist/bin.js"
+    "iflow-mcp_duct-tape-and-markdown-freelance": "dist/bin.js"
   },
   "publishConfig": {
     "access": "public"
